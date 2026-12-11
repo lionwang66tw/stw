@@ -6,7 +6,11 @@ html,body{
 }
 body {
     background-color: #F0E5D0;
-    
+
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+
 }
     .hero {
         position: relative; /* 讓 ::before 能定位 */
