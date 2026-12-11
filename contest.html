@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>比賽經歷</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN"
+        crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="lion.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    body { background-color: #fdfcf8; }
+    .award-card {
+        border: none;
+        border-radius: 12px;
+        padding: 20px;
+        background: linear-gradient(135deg, #fff, #f9f6f1);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .award-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .award-year {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #ff7f50;
+        margin-bottom: 0.5rem;
+    }
+    .award-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        margin-bottom: 0.3rem;
+    }
+    .award-desc {
+        font-size: 1rem;
+        color: #555;
+    }
+</style>
+</head>
+<script>
+function filterAwards(type, btn) {
+    document.querySelectorAll('.container.content-area > .col').forEach(item => {
+        const isLion = item.classList.contains('award-item');
+
+        if (type === 'all') {
+            item.style.display = '';
+        } 
+        else if (type === 'lion') {
+            item.style.display = isLion ? '' : 'none';
+        } 
+        else if (type === 'martial') {
+            item.style.display = isLion ? 'none' : '';
+        }
+    });
+
+    document.querySelectorAll('.btn-group .btn').forEach(button => {
+        button.classList.remove('btn-dark', 'active');
+        button.classList.add('btn-outline-dark');
+    });
+
+    btn.classList.remove('btn-outline-dark');
+    btn.classList.add('btn-dark', 'active');
+}
+</script>
+
+<body style="background-color: #ebd4b0">
+<div id="navbar-placeholder"></div>
+<script src="navbar.js"></script>
+
+<div class="container content-area pb-5">
+    <h2 class="text-center mb-5">得獎紀錄</h2>
+
+    <div class="text-center mb-4">
+        <div class="btn-group" role="group">
+            <button class="btn btn-dark active" onclick="filterAwards('all', this)">全部</button>
+            <button class="btn btn-outline-dark" onclick="filterAwards('lion', this)">龍獅</button>
+            <button class="btn btn-outline-dark" onclick="filterAwards('martial', this)">武術</button>
+        </div>
+    </div>
+
+        <!-- 獎項23 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2026</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/19w1zvPbr2/" target="_blank"
+                    class="text-decoration-none text-dark">115全民運動會－龍獅運動</a>
+                </div>
+                <div class="award-desc">臺北市－臺灣獅 第一名、客家獅 第一名、多獅 第一名、龍鳳獅 第二名、障礙南獅 第二名、競速南獅 第三名</div>
+            </div>
+        </div>
+
+        <!-- 獎項22 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2025</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/19w1zvPbr2/" target="_blank"
+                    class="text-decoration-none text-dark">114年全國民俗運動匯演活動</a>
+                </div>
+                <div class="award-desc">臺灣獅 特優、客家獅 特優</div>
+            </div>
+        </div>
+
+        <!-- 獎項21 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2024</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1A9Le85MrG/" target="_blank"
+                    class="text-decoration-none text-dark">113全民運動會－龍獅運動</a>
+                </div>
+                <div class="award-desc">臺北市－臺灣獅 第二名、客家獅 第二名、多獅 第二名、龍鳳獅 第三名、障礙南獅 第一名</div>
+            </div>
+        </div>
+
+        <!-- 獎項20 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2023</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1cQEcAKjtZ/" target="_blank"
+                    class="text-decoration-none text-dark">2023年全國菁英盃國武術錦標賽</a>
+                </div>
+                <div class="award-desc">13金🏅7銀🥈4銅🥉以及團體總成績第二名✌🏻</div>
+            </div>
+        </div>
+
+        <!-- 獎項19 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2022</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1J7vaUAqeW/" target="_blank"
+                    class="text-decoration-none text-dark">111全民運動會－龍獅運動</a>
+                </div>
+                <div class="award-desc">臺北市－臺灣獅 第二名、客家獅 第一名、多獅 第三名、龍鳳獅 第三名、障礙南獅 第一名</div>
+            </div>
+        </div>
+
+        <!-- 獎項18 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2022</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/18Eswe5tRa/" target="_blank"
+                    class="text-decoration-none text-dark">111年臺北市青年盃國武術錦標賽</a>
+                </div>
+                <div class="award-desc">21金🏅️8銀🥈2銅🥉以及團體總成績第二名✌🏻</div>
+            </div>
+        </div>
+
+        <!-- 獎項17 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2020</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1EG97XsJmh/" target="_blank"
+                    class="text-decoration-none text-dark">109全民運動會－龍獅運動</a>
+                </div>
+                <div class="award-desc">臺北市－臺灣獅 第一名、客家獅 第二名</div>
+            </div>
+        </div>
+
+        <!-- 獎項16 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2020</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1EG97XsJmh/" target="_blank"
+                    class="text-decoration-none text-dark">109年臺北市青年盃國武術錦標賽</a>
+                </div>
+                <div class="award-desc">8金🏅️5銀🥈5銅🥉</div>
+            </div>
+        </div>
+
+        <!-- 獎項15 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2019</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1X8FmDH1Ta/" target="_blank"
+                    class="text-decoration-none text-dark">108年全國教育盃國武術錦標賽</a>
+                </div>
+                <div class="award-desc">1金🏅️2銀🥈1銅🥉以及3個第四名</div>
+            </div>
+        </div>
+    
+        <!-- 獎項14 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2019</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1Z1yqoqkgV/" target="_blank"
+                    class="text-decoration-none text-dark">2019年全國菁英盃國術錦標賽</a>
+                </div>
+                <div class="award-desc">3金🏅️1銀🥈3銅🥉</div>
+            </div>
+        </div>    
+    
+        <!-- 獎項13 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2018</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1A8s9gwR1C/" target="_blank"
+                    class="text-decoration-none text-dark">2018年全國菁英盃國武術錦標賽</a>
+                </div>
+                <div class="award-desc">大家都有得獎喔!</div>
+            </div>
+        </div>    
+    
+    <!-- 獎項12 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2018</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/18XcfMfMeG/" target="_blank"
+                    class="text-decoration-none text-dark">107全民運動會－龍獅運動</a>
+                </div>
+                <div class="award-desc">臺北市－臺灣獅 第一名</div>
+            </div>
+        </div>    
+    
+        <!-- 獎項11 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2016</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1GKMtZy3P5/" target="_blank"
+                    class="text-decoration-none text-dark">105全民運動會－龍獅運動</a>
+                </div>
+                <div class="award-desc">臺北市－臺灣獅 第三名</div>
+            </div>
+        </div>
+
+        <!-- 獎項10 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2016</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/1N5HJWDmem/" target="_blank"
+                    class="text-decoration-none text-dark">105年教育盃武術錦標賽</a>
+                </div>
+                <div class="award-desc">大家都有得獎喔!</div>
+            </div>
+        </div>
+    
+        <!-- 獎項9 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2015</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/1Aa2FdUn1C/" target="_blank"
+                    class="text-decoration-none text-dark">2015年菁英盃台北國際城市國武術邀請賽</a>
+                </div>
+                <div class="award-desc">21金🏅️7銀🥈4銅🥉以及1個第四名</div>
+            </div>
+        </div>
+
+        <!-- 獎項8 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2014</div>
+                <div class="award-title"></div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/1E1BKrJjeS/" target="_blank"
+                    class="text-decoration-none text-dark">103全民運動會－龍獅運動</a>
+                </div>
+                <div class="award-desc">臺北市－臺灣獅 第一名</div>
+            </div>
+        </div>
+
+        <!-- 獎項7 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2014</div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/1AD9B6aTYB/" target="_blank"
+                    class="text-decoration-none text-dark">民國103年台北市青年盃國術錦標賽</a>
+                </div>
+                <div class="award-desc">約6人出賽，大家都有拿到很好的成績。</div>
+            </div>
+        </div>
+
+        <!-- 獎項6 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2013</div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/1A8qZsS4Jb/" target="_blank"
+                    class="text-decoration-none text-dark">2013年全國菁英盃國武術錦標賽</a>
+                </div>
+                <div class="award-desc">大家都有得獎喔!</div>
+            </div>
+        </div>
+
+        <!-- 獎項5 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2012</div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/share/p/18tC6Uy2dm/" target="_blank"
+                    class="text-decoration-none text-dark">2012年全國菁英盃國武術錦標賽</a>
+                </div>
+                <div class="award-desc">16金🏅️3銀🥈。</div>
+            </div>
+        </div>
+
+        <!-- 獎項4 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2012</div>
+                <div class="award-title">101全民運動會－龍獅運動</div>
+                <div class="award-desc">臺北市－臺灣獅 第二名</div>
+            </div>
+        </div>
+
+        <!-- 獎項3 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2012</div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/media/set/?set=a.312906398787195&type=3" target="_blank"
+                    class="text-decoration-none text-dark">民國101年臺北市青年盃國術錦標賽</a>
+                </div>
+                <div class="award-desc">大約6人出賽，大家都有拿到很好的成績。</div>
+            </div>
+        </div>
+
+        <!-- 獎項2 -->
+        <div class="col award-item" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2010</div>
+                <div class="award-title">99全民運動會－龍獅運動</div>
+                <div class="award-desc">臺北市－臺灣獅 第三名</div>
+            </div>
+        </div>
+
+        <!-- 獎項1 -->
+        <div class="col" style="padding-bottom: 10px;">
+            <div class="award-card h-100">
+                <div class="award-year">2010</div>
+                <div class="award-title">
+                    <a href="https://www.facebook.com/media/set/?set=a.314658608611974&type=3" target="_blank"
+                    class="text-decoration-none text-dark">2010年菁英盃國武術錦標賽</a>
+                </div>
+                <div class="award-desc">總共派出十幾人出賽，大家都拿到很好的成績，最終獲得團體獎第二名。</div>
+            </div>
+        </div>
+
+</div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">© 2025 台灣獅頭旺民俗技藝發展協會 | 保留所有權利</p>
+    </footer>
+
+</body>
+</html>
