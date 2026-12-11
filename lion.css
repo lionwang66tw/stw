@@ -1,10 +1,12 @@
 html,body{
     width: 100%;
     height: 100%;
-
-    padding-top: 60px; /* 導覽列高度 */
-
+    padding-top: 60px;/* 導覽列高度 */
     font-family:"Roboto Condensed", sans-serif;
+}
+body {
+    background-color: #F0E5D0;
+    
 }
     .hero {
         position: relative; /* 讓 ::before 能定位 */
@@ -30,6 +32,26 @@ html,body{
         position: relative;
         z-index: 1;
     }
+
+    /* 標題換行控制 */
+    .hero-title-group {
+        white-space: nowrap;
+    }
+
+    /* 765px 以下：兩行 */
+    @media (max-width: 768px) {
+        .hero-title-group {
+            display: block;
+        }
+    }
+
+    /* 493px 以下：三行 */
+    @media (max-width: 493px) {
+        .hero-title-group:first-child span {
+            display: block;
+        }
+    }
+
     .hero h1 {
         font-size: 3rem;
         font-weight: 700;
