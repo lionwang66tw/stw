@@ -99,7 +99,19 @@ body {
     margin-top: 60px;
     padding-top: 20px;
 }
+.activity-link {
+    color: #8A5A2B;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
+    font-weight: 600;
+    transition: 0.2s;
+}
 
+.activity-link:hover {
+    color: #B47A3C;
+    text-decoration-thickness: 2px;
+}
 /* 在不同螢幕尺寸下調整高度 */
 @media (max-width: 768px) { /* 最大螢幕寬度為 768px（行動裝置） */
     /* html, body {
