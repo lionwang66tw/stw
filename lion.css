@@ -112,6 +112,43 @@ body {
     color: #B47A3C;
     text-decoration-thickness: 2px;
 }
+/* 得獎紀錄頁面設定 */
+.award-card {
+        border: none;
+        border-radius: 12px;
+        padding: 20px;
+        background: linear-gradient(135deg, #fff, #f9f6f1);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .award-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .award-year {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #ff7f50;
+        margin-bottom: 0.5rem;
+    }
+    .award-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        margin-bottom: 0.3rem;
+    }
+    .award-desc {
+        font-size: 1rem;
+        color: #555;
+    }
+
+    /* 活動演出頁面設定 */
+    .event-card { position: relative; overflow: hidden; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); margin-bottom: 1.5rem; }
+    .event-date { position: absolute; top: 10px; left: 10px; background-color: #ff7f50; color: #fff; padding: 5px 10px; border-radius: 5px; font-weight: bold; z-index: 2; }
+    .event-content { padding: 15px; }
+    .event-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 5px; }
+    .event-location { font-size: 0.9rem; color: #555; margin-bottom: 10px; }
+    .carousel-item img { object-fit: cover; height: 200px; }
+
 /* 在不同螢幕尺寸下調整高度 */
 @media (max-width: 768px) { /* 最大螢幕寬度為 768px（行動裝置） */
     /* html, body {
